@@ -1,0 +1,50 @@
+# script_inf_cit
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Conxuntu de scripts ya ferramientes rellacionaes con script_inf_cit.
+
+## Main files
+
+- `auditar_cita_previa.py`
+- `mirror_repos.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/script_inf_c.git
+cd script_inf_c
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+python3 auditar_cita_previa.py [archivo_salida.md]
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/script_inf_c`
+- GitLab: `BENDER_5000/script_inf_c`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
