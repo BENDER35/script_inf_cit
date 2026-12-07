@@ -1,4 +1,9 @@
-# script_inf_cit
+# Mirror Status
+- GitHub: https://github.com/BENDER35/script_inf_cit
+- GitLab: https://gitlab.com/BENDER_5000/script_inf_cit
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 [Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
 
